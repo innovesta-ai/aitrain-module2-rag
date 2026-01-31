@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated
+models/
+outputs/
+artifacts/pdf/
+
+# macOS
+.DS_Store
+
+# Instructor-only
+comments.md
+Module_2_Presentation.md
+
+# Pre-executed notebooks (students run their own)
+notebooks/02_rag_pipeline_executed.ipynb
